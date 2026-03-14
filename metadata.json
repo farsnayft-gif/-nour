@@ -1,0 +1,8 @@
+{
+  "name": "نور | Noor",
+  "description": "A modern, elegant Islamic digital companion featuring Quran, prayer times, Adhkar, and daily AI-powered spiritual reminders.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
